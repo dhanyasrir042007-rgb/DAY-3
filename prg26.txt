@@ -1,0 +1,23 @@
+class Swap
+{
+int temp,a,b;
+void method() // Parameterized method
+{
+
+temp=a;
+a=b;
+b=temp;
+}
+}
+class Main
+{
+public static void main(String args[]) // Entry point
+{
+Swap s=new Swap();
+s.a=10;
+s.b=5;
+s.method();
+System.out.println("a is : " + s.a);
+System.out.println("b is : " + s.b);
+}
+}
